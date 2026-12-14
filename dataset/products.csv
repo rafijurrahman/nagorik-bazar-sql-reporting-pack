@@ -1,0 +1,301 @@
+product_id,product_name,category,subcategory,brand,cost_price,list_price
+1,"Men's Silk-Blend Panjabi – Sky Blue, L",Fashion,Men's Panjabi,Nagorik Craft,660,1250
+2,"Men's Cotton Panjabi – Cream, XXL",Fashion,Men's Panjabi,Nagorik Urban,610,1250
+3,"Men's Silk-Blend Panjabi – Olive, S",Fashion,Men's Panjabi,Nagorik Urban,1640,3499
+4,"Men's Embroidered Panjabi – Burgundy, S",Fashion,Men's Panjabi,Nagorik Heritage,920,1499
+5,"Men's Silk-Blend Panjabi – White, XL",Fashion,Men's Panjabi,Nagorik Thread,1230,2499
+6,"Men's Embroidered Panjabi – Charcoal, M",Fashion,Men's Panjabi,Nagorik Thread,1890,3499
+7,"Men's Embroidered Panjabi – White, L",Fashion,Men's Panjabi,Nagorik Thread,540,999
+8,"Men's Cotton Panjabi – Mustard, XL",Fashion,Men's Panjabi,Nagorik Heritage,1670,3499
+9,"Men's Silk-Blend Panjabi – Beige, S",Fashion,Men's Panjabi,Nagorik Heritage,720,1499
+10,"Men's Embroidered Panjabi – Ash Grey, M",Fashion,Men's Panjabi,Nagorik Thread,1760,3499
+11,"Men's Silk-Blend Panjabi – Black, XXL",Fashion,Men's Panjabi,Nagorik Urban,770,1250
+12,"Men's Embroidered Panjabi – Burgundy, XL",Fashion,Men's Panjabi,Nagorik Urban,970,1999
+13,"Men's Silk-Blend Panjabi – Sky Blue, L",Fashion,Men's Panjabi,Nagorik Thread,1190,1999
+14,"Men's Cotton Panjabi – Sky Blue, XL",Fashion,Men's Panjabi,Nagorik Heritage,1310,2499
+15,"Men's Cotton Panjabi – Burgundy, L",Fashion,Men's Panjabi,Nagorik,1310,2499
+16,"Men's Silk-Blend Panjabi – Ash Grey, M",Fashion,Men's Panjabi,Nagorik,1360,2499
+17,"Men's Embroidered Panjabi – Maroon, M",Fashion,Men's Panjabi,Nagorik,710,1499
+18,"Jamdani Saree – Ash Grey, S",Fashion,Women's Saree,Nagorik Thread,2850,4999
+19,"Cotton Tant Saree – Beige, S",Fashion,Women's Saree,Nagorik Craft,1460,2999
+20,"Half-Silk Saree – Charcoal, L",Fashion,Women's Saree,Nagorik Craft,1480,2499
+21,"Cotton Tant Saree – Navy, S",Fashion,Women's Saree,Nagorik Urban,750,1499
+22,"Cotton Tant Saree – Burgundy, S",Fashion,Women's Saree,Nagorik Heritage,3860,6499
+23,"Cotton Tant Saree – Beige, L",Fashion,Women's Saree,Nagorik Thread,1670,2999
+24,"Cotton Tant Saree – Beige, XL",Fashion,Women's Saree,Nagorik Thread,2420,3999
+25,"Cotton Tant Saree – Black, M",Fashion,Women's Saree,Nagorik Heritage,3030,6499
+26,"Half-Silk Saree – Sky Blue, M",Fashion,Women's Saree,Nagorik Craft,2440,4999
+27,"Cotton Tant Saree – Burgundy, XL",Fashion,Women's Saree,Nagorik,1720,2999
+28,"Jamdani Saree – Sky Blue, XXL",Fashion,Women's Saree,Nagorik Heritage,880,1499
+29,"Half-Silk Saree – Olive, XXL",Fashion,Women's Saree,Nagorik Heritage,2360,3999
+30,"Georgette Saree – Navy, XL",Fashion,Women's Saree,Nagorik Urban,1640,2999
+31,"Cotton Tant Saree – Teal, S",Fashion,Women's Saree,Nagorik Urban,2040,3999
+32,"Jamdani Saree – Burgundy, L",Fashion,Women's Saree,Nagorik,2680,4999
+33,"Jamdani Saree – Olive, XL",Fashion,Women's Saree,Nagorik,1200,1999
+34,"Half-Silk Saree – Ash Grey, S",Fashion,Women's Saree,Nagorik Craft,1300,2499
+35,"Cotton Tant Saree – Olive, XL",Fashion,Women's Saree,Nagorik,2460,3999
+36,"Georgette Saree – Charcoal, L",Fashion,Women's Saree,Nagorik Urban,1820,2999
+37,"Cotton Tant Saree – Sky Blue, XL",Fashion,Women's Saree,Nagorik,1380,2999
+38,"Half-Silk Saree – Mustard, L",Fashion,Women's Saree,Nagorik Thread,2820,4999
+39,"Half-Silk Saree – Mustard, XXL",Fashion,Women's Saree,Nagorik Thread,1850,2999
+40,"Georgette Saree – Navy, XXL",Fashion,Women's Saree,Nagorik,1580,2999
+41,"Women's Cotton Kurti – Black, XL",Fashion,Women's Kurti,Nagorik Thread,1140,1999
+42,"Women's Printed Kurti – Burgundy, XL",Fashion,Women's Kurti,Nagorik Urban,1500,2499
+43,"Women's Printed Kurti – Cream, XXL",Fashion,Women's Kurti,Nagorik,610,999
+44,"Women's Printed Kurti – Mustard, M",Fashion,Women's Kurti,Nagorik Craft,480,999
+45,"Women's Three-Piece Set – Olive, M",Fashion,Women's Kurti,Nagorik Urban,1430,2499
+46,"Women's Printed Kurti – Cream, M",Fashion,Women's Kurti,Nagorik Craft,1480,2499
+47,"Women's Printed Kurti – Navy, M",Fashion,Women's Kurti,Nagorik,560,1250
+48,"Women's Three-Piece Set – Black, XL",Fashion,Women's Kurti,Nagorik Craft,1170,2499
+49,"Women's Cotton Kurti – Mustard, L",Fashion,Women's Kurti,Nagorik Thread,490,999
+50,"Women's Printed Kurti – Charcoal, M",Fashion,Women's Kurti,Nagorik,1230,2499
+51,"Women's Printed Kurti – Maroon, S",Fashion,Women's Kurti,Nagorik,1450,2499
+52,"Women's Cotton Kurti – Navy, XXL",Fashion,Women's Kurti,Nagorik,1470,2499
+53,"Women's Printed Kurti – Teal, XL",Fashion,Women's Kurti,Nagorik Thread,1470,2499
+54,"Women's Cotton Kurti – Indigo, XL",Fashion,Women's Kurti,Nagorik Craft,530,999
+55,"Women's Printed Kurti – White, XXL",Fashion,Women's Kurti,Nagorik Thread,460,799
+56,"Men's Formal Shirt – Navy, XL",Fashion,Men's Shirt,Nagorik,1070,1999
+57,"Men's T-Shirt – Beige, XL",Fashion,Men's Shirt,Nagorik Craft,730,1250
+58,"Men's T-Shirt – Navy, XL",Fashion,Men's Shirt,Nagorik Urban,300,499
+59,"Men's Casual Checked Shirt – Black, L",Fashion,Men's Shirt,Nagorik Craft,1100,1999
+60,"Men's Casual Checked Shirt – Black, L",Fashion,Men's Shirt,Nagorik Urban,570,1250
+61,"Men's Polo Shirt – Olive, XXL",Fashion,Men's Shirt,Nagorik Heritage,1230,1999
+62,"Men's Polo Shirt – White, XL",Fashion,Men's Shirt,Nagorik,1190,1999
+63,"Men's Polo Shirt – Charcoal, S",Fashion,Men's Shirt,Nagorik,1040,1999
+64,"Men's T-Shirt – Burgundy, XXL",Fashion,Men's Shirt,Nagorik Heritage,490,999
+65,"Men's T-Shirt – Navy, XL",Fashion,Men's Shirt,Nagorik Thread,240,499
+66,"Men's T-Shirt – Sky Blue, M",Fashion,Men's Shirt,Nagorik Heritage,520,999
+67,"Men's T-Shirt – Cream, XL",Fashion,Men's Shirt,Nagorik,690,1250
+68,"Men's Casual Checked Shirt – Cream, L",Fashion,Men's Shirt,Nagorik Urban,240,499
+69,"Men's Casual Checked Shirt – Sky Blue, L",Fashion,Men's Shirt,Nagorik Craft,430,750
+70,"Men's Formal Trousers – Ash Grey, XXL",Fashion,Men's Trousers,Nagorik,1520,2499
+71,"Men's Denim Jeans – Teal, M",Fashion,Men's Trousers,Nagorik Thread,480,999
+72,"Men's Chino Trousers – Cream, S",Fashion,Men's Trousers,Nagorik Craft,1480,2499
+73,"Men's Chino Trousers – Maroon, L",Fashion,Men's Trousers,Nagorik Heritage,600,999
+74,"Men's Chino Trousers – Beige, S",Fashion,Men's Trousers,Nagorik,610,999
+75,"Men's Denim Jeans – Teal, L",Fashion,Men's Trousers,Nagorik Craft,1110,1999
+76,"Men's Chino Trousers – Indigo, L",Fashion,Men's Trousers,Nagorik Craft,950,1999
+77,"Men's Denim Jeans – Navy, L",Fashion,Men's Trousers,Nagorik Thread,580,999
+78,"Men's Chino Trousers – Teal, L",Fashion,Men's Trousers,Nagorik Heritage,1530,2499
+79,"Men's Chino Trousers – Charcoal, XXL",Fashion,Men's Trousers,Nagorik,900,1499
+80,"Men's Formal Trousers – Black, S",Fashion,Men's Trousers,Nagorik Craft,900,1499
+81,"Men's Formal Trousers – Ash Grey, XXL",Fashion,Men's Trousers,Nagorik Thread,1130,2499
+82,"Men's Formal Trousers – Teal, XL",Fashion,Men's Trousers,Nagorik Urban,970,1999
+83,"Men's Formal Trousers – Black, XXL",Fashion,Men's Trousers,Nagorik Craft,800,1499
+84,"Men's Formal Trousers – Ash Grey, L",Fashion,Men's Trousers,Nagorik Thread,1020,1999
+85,"Men's Chino Trousers – Maroon, S",Fashion,Men's Trousers,Nagorik,540,999
+86,"Men's Denim Jeans – Teal, M",Fashion,Men's Trousers,Nagorik Thread,700,1250
+87,"Men's Formal Trousers – Olive, L",Fashion,Men's Trousers,Nagorik Thread,630,1250
+88,"Men's Chino Trousers – Ash Grey, XXL",Fashion,Men's Trousers,Nagorik Craft,1080,1999
+89,"Men's Formal Trousers – Olive, L",Fashion,Men's Trousers,Nagorik Heritage,710,1499
+90,"Men's Denim Jeans – White, XXL",Fashion,Men's Trousers,Nagorik Heritage,770,1499
+91,"Men's Chino Trousers – Olive, S",Fashion,Men's Trousers,Nagorik Heritage,1170,1999
+92,"Men's Formal Trousers – Mustard, XXL",Fashion,Men's Trousers,Nagorik,1290,2499
+93,"Men's Denim Jeans – Black, XL",Fashion,Men's Trousers,Nagorik Heritage,1210,1999
+94,"Men's Formal Trousers – Burgundy, S",Fashion,Men's Trousers,Nagorik Craft,1210,2499
+95,Kids Panjabi Set,Fashion,Kids Wear,Nagorik Craft,370,750
+96,Kids Denim Shorts,Fashion,Kids Wear,Nagorik Craft,720,1250
+97,Kids T-Shirt,Fashion,Kids Wear,Nagorik Heritage,450,750
+98,Kids T-Shirt,Fashion,Kids Wear,Nagorik,210,399
+99,Kids Cotton Frock,Fashion,Kids Wear,Nagorik Urban,410,750
+100,Kids T-Shirt,Fashion,Kids Wear,Nagorik Urban,480,999
+101,Kids T-Shirt,Fashion,Kids Wear,Nagorik,390,750
+102,Kids Denim Shorts,Fashion,Kids Wear,Nagorik,750,1250
+103,Kids T-Shirt,Fashion,Kids Wear,Nagorik Urban,200,399
+104,Kids Panjabi Set,Fashion,Kids Wear,Nagorik Urban,630,1250
+105,Kids T-Shirt,Fashion,Kids Wear,Nagorik Craft,230,499
+106,Kids Denim Shorts,Fashion,Kids Wear,Nagorik Thread,560,999
+107,Kids T-Shirt,Fashion,Kids Wear,Nagorik Craft,300,499
+108,Kids Cotton Frock,Fashion,Kids Wear,Nagorik Craft,220,399
+109,Kids T-Shirt,Fashion,Kids Wear,Nagorik,250,499
+110,Kids T-Shirt,Fashion,Kids Wear,Nagorik Craft,610,1250
+111,"Men's Running Shoe – Charcoal, 44",Footwear,Men's Shoes,Nagorik Active,1580,2499
+112,"Men's Loafer – Black, 43",Footwear,Men's Shoes,Nagorik Steps,1450,2499
+113,"Men's Loafer – Charcoal, 41",Footwear,Men's Shoes,Nagorik Active,870,1499
+114,"Men's Running Shoe – Black, 40",Footwear,Men's Shoes,Nagorik Leather,1330,2499
+115,"Men's Loafer – Black, 41",Footwear,Men's Shoes,Nagorik Comfort,2330,4499
+116,"Men's Running Shoe – Charcoal, 44",Footwear,Men's Shoes,Nagorik Steps,500,999
+117,"Men's Leather Formal Shoe – Navy, 39",Footwear,Men's Shoes,Nagorik Comfort,1590,2499
+118,"Men's Sandal – Maroon, 39",Footwear,Men's Shoes,Nagorik Steps,940,1499
+119,"Men's Sandal – Charcoal, 43",Footwear,Men's Shoes,Nagorik Active,770,1499
+120,"Men's Loafer – Maroon, 39",Footwear,Men's Shoes,Nagorik Steps,640,999
+121,"Men's Sandal – Navy, 44",Footwear,Men's Shoes,Nagorik Active,2150,3499
+122,"Men's Sandal – Brown, 39",Footwear,Men's Shoes,Nagorik Leather,1790,3499
+123,"Men's Leather Formal Shoe – Charcoal, 44",Footwear,Men's Shoes,Nagorik Active,1830,3499
+124,"Men's Leather Formal Shoe – White, 40",Footwear,Men's Shoes,Nagorik Steps,570,999
+125,"Men's Loafer – Charcoal, 42",Footwear,Men's Shoes,Nagorik Active,1310,2499
+126,"Women's Heel Sandal – Charcoal, 43",Footwear,Women's Shoes,Nagorik Steps,490,799
+127,"Women's Heel Sandal – Navy, 42",Footwear,Women's Shoes,Nagorik Comfort,1670,2999
+128,"Women's Heel Sandal – Black, 42",Footwear,Women's Shoes,Nagorik Steps,410,799
+129,"Women's Flat Pump – Navy, 41",Footwear,Women's Shoes,Nagorik Leather,640,999
+130,"Women's Heel Sandal – Tan, 44",Footwear,Women's Shoes,Nagorik Active,1060,1999
+131,"Women's Heel Sandal – Navy, 44",Footwear,Women's Shoes,Nagorik Steps,1260,1999
+132,"Women's Sneaker – White, 40",Footwear,Women's Shoes,Nagorik Comfort,820,1499
+133,"Women's Heel Sandal – Navy, 41",Footwear,Women's Shoes,Nagorik Active,1880,2999
+134,"Women's Flat Pump – Navy, 41",Footwear,Women's Shoes,Nagorik Active,1900,2999
+135,"Women's Sneaker – Black, 44",Footwear,Women's Shoes,Nagorik Comfort,600,999
+136,"Women's Flat Pump – Charcoal, 42",Footwear,Women's Shoes,Nagorik Comfort,880,1499
+137,"Women's Heel Sandal – Tan, 44",Footwear,Women's Shoes,Nagorik Comfort,560,999
+138,"Women's Heel Sandal – Maroon, 39",Footwear,Women's Shoes,Nagorik Active,580,999
+139,"Women's Heel Sandal – Brown, 39",Footwear,Women's Shoes,Nagorik Comfort,1130,1999
+140,"Women's Sneaker – White, 42",Footwear,Women's Shoes,Nagorik Comfort,1200,1999
+141,"Women's Heel Sandal – Charcoal, 41",Footwear,Women's Shoes,Nagorik Comfort,1170,1999
+142,"Women's Flat Pump – White, 41",Footwear,Women's Shoes,Nagorik Comfort,1620,2999
+143,"Women's Flat Pump – Maroon, 39",Footwear,Women's Shoes,Nagorik Comfort,1720,2999
+144,"Women's Flat Pump – Brown, 43",Footwear,Women's Shoes,Nagorik Active,520,999
+145,"Women's Flat Pump – White, 39",Footwear,Women's Shoes,Nagorik Leather,510,799
+146,"Kids Sandal – Charcoal, 39",Footwear,Kids Shoes,Nagorik Active,300,499
+147,"Kids Sneaker – Brown, 43",Footwear,Kids Shoes,Nagorik Leather,400,750
+148,"Kids School Shoe – White, 43",Footwear,Kids Shoes,Nagorik Leather,740,1250
+149,"Kids Sandal – Brown, 40",Footwear,Kids Shoes,Nagorik Comfort,790,1250
+150,"Kids Sneaker – White, 44",Footwear,Kids Shoes,Nagorik Leather,270,499
+151,"Kids Sneaker – Tan, 43",Footwear,Kids Shoes,Nagorik Leather,680,1250
+152,"Kids Sneaker – Maroon, 42",Footwear,Kids Shoes,Nagorik Steps,460,750
+153,"Kids Sandal – White, 41",Footwear,Kids Shoes,Nagorik Active,310,499
+154,"Kids Sandal – Maroon, 44",Footwear,Kids Shoes,Nagorik Comfort,790,1499
+155,"Kids Sandal – Maroon, 42",Footwear,Kids Shoes,Nagorik Leather,290,499
+156,"Kids Sneaker – Tan, 39",Footwear,Kids Shoes,Nagorik Leather,880,1499
+157,"Kids Sneaker – White, 44",Footwear,Kids Shoes,Nagorik Steps,310,499
+158,"Kids Sandal – Maroon, 39",Footwear,Kids Shoes,Nagorik Steps,760,1250
+159,"Kids School Shoe – White, 44",Footwear,Kids Shoes,Nagorik Steps,580,999
+160,"Kids School Shoe – Brown, 40",Footwear,Kids Shoes,Nagorik Leather,830,1499
+161,Smartphone 128GB Max L53,Electronics,Smartphone,Nagorik Sound,19160,27999
+162,Smartphone 256GB Plus Y31,Electronics,Smartphone,Nagorik Sound,9170,12999
+163,Smartphone 256GB Plus L84,Electronics,Smartphone,Nagorik Tech,15360,21999
+164,Smartphone 64GB Max Y63,Electronics,Smartphone,Nagorik Tech,12710,17999
+165,Smartphone 128GB Pro E27,Electronics,Smartphone,Nagorik Sound,19370,27999
+166,Smartphone 256GB Plus G15,Electronics,Smartphone,Nagorik Tech,15700,21999
+167,Smartphone 128GB Max S53,Electronics,Smartphone,Nagorik Sound,18740,27999
+168,Smartphone 64GB Max L97,Electronics,Smartphone,Nagorik Sound,18380,27999
+169,Smartphone 128GB Max Z62,Electronics,Smartphone,Nagorik Sound,16170,21999
+170,Smartphone 256GB Plus T80,Electronics,Smartphone,Nagorik Smart,18620,27999
+171,Smartphone 256GB Z12,Electronics,Smartphone,Nagorik Volt,9820,14999
+172,Smartphone 64GB Lite T63,Electronics,Smartphone,Nagorik Tech,9680,12999
+173,Smartphone 256GB Plus U95,Electronics,Smartphone,Nagorik Sound,31030,44999
+174,Smartphone 128GB Plus Z25,Electronics,Smartphone,Nagorik Sound,9610,12999
+175,Blender 750W N54,Electronics,Home Appliance,Nagorik Sound,1610,2499
+176,Blender 750W Lite A7,Electronics,Home Appliance,Nagorik Tech,11040,14999
+177,Microwave Oven 20L Max R75,Electronics,Home Appliance,Nagorik Sound,4780,7499
+178,Air Fryer 5L T40,Electronics,Home Appliance,Nagorik Tech,2520,3499
+179,Rice Cooker 2.8L P24,Electronics,Home Appliance,Nagorik Tech,3410,4999
+180,Blender 750W Pro R53,Electronics,Home Appliance,Nagorik Volt,6340,9999
+181,Electric Kettle 1.8L Lite R26,Electronics,Home Appliance,Nagorik Sound,2470,3499
+182,Air Fryer 5L Lite V89,Electronics,Home Appliance,Nagorik Smart,5240,7499
+183,Rice Cooker 2.8L G55,Electronics,Home Appliance,Nagorik Tech,11080,14999
+184,Air Fryer 5L Max H45,Electronics,Home Appliance,Nagorik Sound,2170,3499
+185,Electric Kettle 1.8L Plus G77,Electronics,Home Appliance,Nagorik Tech,3380,4999
+186,Blender 750W Max Z85,Electronics,Home Appliance,Nagorik Smart,6990,9999
+187,Ceiling Fan 56 inch Plus Y23,Electronics,Home Appliance,Nagorik Tech,2460,3499
+188,Rice Cooker 2.8L Lite B36,Electronics,Home Appliance,Nagorik Tech,3450,4999
+189,Neckband Earphones Lite P87,Electronics,Audio,Nagorik Volt,1250,1999
+190,Neckband Earphones Plus T50,Electronics,Audio,Nagorik Volt,4120,6499
+191,Bluetooth Speaker Lite F56,Electronics,Audio,Nagorik Sound,4430,6499
+192,Neckband Earphones Plus T22,Electronics,Audio,Nagorik Smart,2130,2999
+193,Neckband Earphones Lite F31,Electronics,Audio,Nagorik Tech,950,1499
+194,Wireless Earbuds Plus G7,Electronics,Audio,Nagorik Sound,970,1499
+195,Over-Ear Headphones Plus K85,Electronics,Audio,Nagorik Sound,4300,6499
+196,Smart TV 32 inch U67,Electronics,TV & Display,Nagorik Sound,16700,22999
+197,Smart TV 32 inch Pro N32,Electronics,TV & Display,Nagorik Smart,20650,32999
+198,Smart TV 55 inch Plus M92,Electronics,TV & Display,Nagorik Tech,14380,22999
+199,Smart TV 55 inch Pro C30,Electronics,TV & Display,Nagorik Tech,17050,22999
+200,Smart TV 55 inch Plus L27,Electronics,TV & Display,Nagorik Volt,40880,54999
+201,Smart TV 55 inch Lite C63,Electronics,TV & Display,Nagorik Tech,36260,54999
+202,Smart TV 43 inch Lite E96,Electronics,TV & Display,Nagorik Volt,22960,32999
+203,Smart TV 32 inch Pro A30,Electronics,TV & Display,Nagorik Sound,24740,32999
+204,Smart TV 32 inch Plus M28,Electronics,TV & Display,Nagorik Volt,15960,22999
+205,Smart TV 43 inch U47,Electronics,TV & Display,Nagorik Volt,23370,32999
+206,Smart TV 43 inch Plus F90,Electronics,TV & Display,Nagorik Smart,39620,54999
+207,Smart TV 55 inch H25,Electronics,TV & Display,Nagorik Tech,22770,32999
+208,Smart TV 55 inch Pro S20,Electronics,TV & Display,Nagorik Tech,24160,32999
+209,Smart TV 32 inch Pro Y10,Electronics,TV & Display,Nagorik Tech,41030,54999
+210,Smart TV 32 inch Max C70,Electronics,TV & Display,Nagorik Tech,22310,32999
+211,Smart TV 32 inch N68,Electronics,TV & Display,Nagorik Tech,21090,32999
+212,Smart TV 43 inch Pro P46,Electronics,TV & Display,Nagorik Sound,35130,54999
+213,Smart TV 32 inch F26,Electronics,TV & Display,Nagorik Volt,22160,32999
+214,Smart TV 55 inch Lite Z9,Electronics,TV & Display,Nagorik Sound,38970,54999
+215,Smart TV 43 inch Max U12,Electronics,TV & Display,Nagorik Tech,16010,22999
+216,Smart TV 43 inch Pro G81,Electronics,TV & Display,Nagorik Tech,38770,54999
+217,Smart TV 43 inch Pro A70,Electronics,TV & Display,Nagorik Smart,21710,32999
+218,Smart TV 32 inch Lite T82,Electronics,TV & Display,Nagorik Sound,15470,22999
+219,Smart TV 32 inch Pro C77,Electronics,TV & Display,Nagorik Smart,40010,54999
+220,Smart TV 55 inch M13,Electronics,TV & Display,Nagorik Tech,17200,22999
+221,Cotton Bedsheet Set – Teal,Home & Living,Bedding,Nagorik Home,1010,1499
+222,Pillow Pair – Teal,Home & Living,Bedding,Nagorik Home,570,999
+223,Mattress Protector – Ash Grey,Home & Living,Bedding,Nagorik Home,880,1499
+224,Cotton Bedsheet Set – Maroon,Home & Living,Bedding,Nagorik Kitchen,3200,4999
+225,Winter Quilt – Teal,Home & Living,Bedding,Nagorik Living,920,1499
+226,Mattress Protector – Beige,Home & Living,Bedding,Nagorik Kitchen,1470,2499
+227,Pillow Pair – Burgundy,Home & Living,Bedding,Nagorik Kitchen,2140,3499
+228,Mattress Protector – Mustard,Home & Living,Bedding,Nagorik Home,2760,4999
+229,Pillow Pair – Mustard,Home & Living,Bedding,Nagorik Living,1330,1999
+230,Mattress Protector – Cream,Home & Living,Bedding,Nagorik Living,1430,2499
+231,Pillow Pair – White,Home & Living,Bedding,Nagorik Kitchen,1300,1999
+232,Winter Quilt – White,Home & Living,Bedding,Nagorik Kitchen,2670,4999
+233,Cotton Bedsheet Set – White,Home & Living,Bedding,Nagorik Living,1120,1999
+234,Winter Quilt – Cream,Home & Living,Bedding,Nagorik Living,1490,2499
+235,Cotton Bedsheet Set – Burgundy,Home & Living,Bedding,Nagorik Kitchen,1390,2499
+236,Mattress Protector – Mustard,Home & Living,Bedding,Nagorik Home,1070,1999
+237,Winter Quilt – Cream,Home & Living,Bedding,Nagorik Kitchen,3320,4999
+238,Cotton Bedsheet Set – White,Home & Living,Bedding,Nagorik Kitchen,1350,1999
+239,Cotton Bedsheet Set – Indigo,Home & Living,Bedding,Nagorik Living,2820,4999
+240,Mattress Protector – Cream,Home & Living,Bedding,Nagorik Living,1570,2499
+241,Pillow Pair – Teal,Home & Living,Bedding,Nagorik Living,1540,2499
+242,Cotton Bedsheet Set – Teal,Home & Living,Bedding,Nagorik Kitchen,1510,2499
+243,Cotton Bedsheet Set – White,Home & Living,Bedding,Nagorik Living,1230,1999
+244,Mattress Protector – Black,Home & Living,Bedding,Nagorik Home,860,1499
+245,Cotton Bedsheet Set – Olive,Home & Living,Bedding,Nagorik Kitchen,640,999
+246,Cotton Bedsheet Set – Black,Home & Living,Bedding,Nagorik Kitchen,1080,1999
+247,Pillow Pair – Maroon,Home & Living,Bedding,Nagorik Home,1300,1999
+248,Dinner Set 32 Pcs – Mustard,Home & Living,Kitchenware,Nagorik Living,480,750
+249,Non-Stick Cookware Set – Navy,Home & Living,Kitchenware,Nagorik Living,390,750
+250,Non-Stick Cookware Set – Beige,Home & Living,Kitchenware,Nagorik Living,2650,3999
+251,Non-Stick Cookware Set – Maroon,Home & Living,Kitchenware,Nagorik Home,420,750
+252,Dinner Set 32 Pcs – Cream,Home & Living,Kitchenware,Nagorik Kitchen,2090,3999
+253,Stainless Steel Pot Set – Indigo,Home & Living,Kitchenware,Nagorik Kitchen,1000,1499
+254,Dinner Set 32 Pcs – Black,Home & Living,Kitchenware,Nagorik Home,3550,5999
+255,Dinner Set 32 Pcs – Black,Home & Living,Kitchenware,Nagorik Kitchen,2320,3999
+256,Dinner Set 32 Pcs – Mustard,Home & Living,Kitchenware,Nagorik Home,1600,2499
+257,Table Lamp – White,Home & Living,Home Decor,Nagorik Kitchen,290,499
+258,Curtain Pair – Burgundy,Home & Living,Home Decor,Nagorik Home,1550,2499
+259,Wall Mirror – Charcoal,Home & Living,Home Decor,Nagorik Kitchen,280,499
+260,Wall Clock – White,Home & Living,Home Decor,Nagorik Kitchen,990,1499
+261,Wall Clock – Cream,Home & Living,Home Decor,Nagorik Home,1590,2499
+262,Wall Clock – Ash Grey,Home & Living,Home Decor,Nagorik Home,920,1499
+263,Wall Clock – Sky Blue,Home & Living,Home Decor,Nagorik Home,420,750
+264,Wall Clock – Ash Grey,Home & Living,Home Decor,Nagorik Kitchen,940,1499
+265,Curtain Pair – Mustard,Home & Living,Home Decor,Nagorik Home,1600,2499
+266,Men's Wallet – Mustard,Accessories,Bags,Nagorik,530,999
+267,Men's Wallet – Black,Accessories,Bags,Nagorik Style,460,999
+268,Ladies Handbag – Sky Blue,Accessories,Bags,Nagorik Urban,1730,2999
+269,Men's Wallet – Mustard,Accessories,Bags,Nagorik Style,1690,2999
+270,Tote Bag – Navy,Accessories,Bags,Nagorik Style,460,999
+271,Ladies Handbag – Olive,Accessories,Bags,Nagorik,1590,2999
+272,Tote Bag – Charcoal,Accessories,Bags,Nagorik,860,1499
+273,Tote Bag – Indigo,Accessories,Bags,Nagorik Urban,240,499
+274,Men's Wallet – Sky Blue,Accessories,Bags,Nagorik Style,1390,2999
+275,Travel Backpack – Olive,Accessories,Bags,Nagorik Style,820,1499
+276,Analog Wrist Watch – Ash Grey,Accessories,Watches & Eyewear,Nagorik,1220,2499
+277,Sunglasses – Ash Grey,Accessories,Watches & Eyewear,Nagorik Style,1850,3999
+278,Sunglasses – Sky Blue,Accessories,Watches & Eyewear,Nagorik,600,999
+279,Sunglasses – Indigo,Accessories,Watches & Eyewear,Nagorik Style,590,999
+280,Sunglasses – Sky Blue,Accessories,Watches & Eyewear,Nagorik Style,1440,2499
+281,Digital Watch – Teal,Accessories,Watches & Eyewear,Nagorik,690,1499
+282,Sunglasses – Olive,Accessories,Watches & Eyewear,Nagorik Urban,800,1499
+283,Analog Wrist Watch – Beige,Accessories,Watches & Eyewear,Nagorik,1320,2499
+284,Sunglasses – Indigo,Accessories,Watches & Eyewear,Nagorik,860,1499
+285,Analog Wrist Watch – Beige,Accessories,Watches & Eyewear,Nagorik Urban,2380,3999
+286,Digital Watch – Sky Blue,Accessories,Watches & Eyewear,Nagorik Urban,490,999
+287,Analog Wrist Watch – Indigo,Accessories,Watches & Eyewear,Nagorik,750,1499
+288,Analog Wrist Watch – Olive,Accessories,Watches & Eyewear,Nagorik Urban,540,999
+289,Digital Watch – Burgundy,Accessories,Watches & Eyewear,Nagorik,520,999
+290,Hair Dryer – Burgundy,Accessories,Personal Care,Nagorik,700,1499
+291,Hair Dryer – Charcoal,Accessories,Personal Care,Nagorik,270,499
+292,Perfume 100ml – Charcoal,Accessories,Personal Care,Nagorik,580,999
+293,Perfume 100ml – Black,Accessories,Personal Care,Nagorik Urban,500,999
+294,Perfume 100ml – Beige,Accessories,Personal Care,Nagorik Style,550,999
+295,Perfume 100ml – White,Accessories,Personal Care,Nagorik Urban,230,499
+296,Perfume 100ml – Maroon,Accessories,Personal Care,Nagorik Urban,1160,1999
+297,Perfume 100ml – Maroon,Accessories,Personal Care,Nagorik Style,1110,1999
+298,Hair Dryer – Beige,Accessories,Personal Care,Nagorik Urban,1140,1999
+299,Perfume 100ml – Mustard,Accessories,Personal Care,Nagorik Urban,690,1499
+300,Electric Trimmer – Teal,Accessories,Personal Care,Nagorik Style,760,1499
