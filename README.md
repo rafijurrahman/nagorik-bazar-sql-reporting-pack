@@ -2,83 +2,94 @@
   <img src="assets/logo.png" alt="Nagorik Bazar logo (fictional brand)" width="220" />
 </p>
 
-# Nagorik Bazar SQL Reporting Pack & Power BI Dashboard: Case Study (Sample Data Project)
+# Nagorik Bazar SQL Reporting Pack & BI Dashboard
 
-> **Sample Data Notice:** This is a **Sample Data Project**. Nagorik Bazar is a fictional Bangladeshi retail chain created for portfolio demonstration. Store names, customer records, and transactions are synthetic sample data. No real business or customer data is used.
+## Business Problem
 
-## 1. Business Problem
+In day-to-day analytics roles, business data lives inside normalized relational tables before it ever reaches a visual canvas. Operations, marketing, and finance leaders at Nagorik Bazar needed reproducible SQL answers across 2024–2025 transactions, reconciled cleanly against a 5-table MySQL 8.0 schema:
 
-In production analytics, data rarely starts as a flat CSV. Analysts extract metrics from normalized relational databases using SQL (joins, CTEs, window functions, date-window comparisons) and then publish executive views in Power BI.
+* How fast is cumulative revenue growing month by month, and how sharp is the daily revenue lift during Eid shopping periods compared to normal weeks?
+* Which stores drive the strongest share of company revenue and profit margin, and which category leads inside each store?
+* Who are the chain's highest lifetime value buyers, how frequently do repeat buyers reorder, and which once-active customers have gone quiet over the last 90 days?
+* How heavily does revenue depend on top VIP buyers versus one-time shoppers?
 
-This case study models Nagorik Bazar's 2024–2025 retail operations as a **5-table normalized MySQL 8.0 database**, answers 12 business questions in SQL (`dataset/queries.sql`), reconciles every figure to the penny (**BDT 185,214,098**), and presents the results in a 3-page Power BI report.
+I designed the 5-table normalized MySQL schema (`customers`, `products`, `stores`, `orders`, `order_items`), wrote 12 analytical queries using joins, CTEs, window functions (`SUM() OVER`, `RANK()`, `LAG()`, `ROW_NUMBER()`), and date-window logic, reconciled total revenue to the exact taka (৳185,214,098), and surfaced the results in an interactive 3-page Power BI report.
 
-## 2. Normalized MySQL Schema
+---
 
-The database (`dataset/schema.sql`) separates order headers from line items across 5 relational tables:
+## Key Analytical Findings
 
-| Table | Rows | Purpose & Keys |
-|---|---|---|
-| `stores` | 12 | `store_id` (PK), `store_name`, `city`, `region` |
-| `products` | 300 | `product_id` (PK), `product_name`, `category`, `subcategory`, `brand`, `cost_price`, `list_price` |
-| `customers` | 8,000 | `customer_id` (PK), `customer_name`, `gender`, `age_group`, `city`, `signup_date` |
-| `orders` | 49,809 | `order_id` (PK), `customer_id` (FK), `store_id` (FK), `order_date`, `payment_method` |
-| `order_items` | 50,052 | `order_item_id` (PK), `order_id` (FK), `product_id` (FK), `quantity`, `unit_price`, `discount_pct` |
+### 1. Full SQL-to-BI financial reconciliation
+Grouping Nagorik Bazar's 50,052 `order_items` across 49,809 distinct `orders` reconciles to exactly ৳185,214,098 in total revenue and ৳69,979,138 in gross profit (37.8% margin). Monthly cumulative revenue climbs steadily across 24 months, peaking in March 2025 (৳10.82M).
 
-## 3. The 12 Business SQL Queries (`dataset/queries.sql`)
+### 2. Eid shopping surges +45.8% per day over normal periods
+SQL Query 11 isolates 98 Eid-window shopping days across 2024–2025. Average daily revenue jumps to ৳348,062/day during Eid windows compared to ৳238,711/day outside Eid periods, even with average Eid discounts rising to 8.7%.
 
-| # | Business Question | SQL Techniques Used |
-|---|---|---|
-| Q1 | Monthly revenue trend (2024–2025) | `DATE_FORMAT`, `GROUP BY`, `SUM` |
-| Q2 | Top 10 customers by lifetime value (LTV) | Multi-table `JOIN`, `SUM`, `ORDER BY`, `LIMIT` |
-| Q3 | Quiet customers inactive for 90+ days (win-back list) | `NOT EXISTS` / `MAX(order_date)`, `DATE_SUB` |
-| Q4 | Cumulative running total of monthly revenue | Window function `SUM(...) OVER (ORDER BY month)` |
-| Q5 | Top 10 products ranked within each category | `RANK() OVER (PARTITION BY category ORDER BY revenue DESC)` |
-| Q6 | Month-over-month (MoM) revenue growth % | `LAG()` window function |
-| Q7 | Repeat purchase rate across buying customers | CTE + `CASE` |
-| Q8 | Average days between orders per repeat customer | `LAG()` per customer + `DATEDIFF()` |
-| Q9 | Store/region revenue, share of total %, and gross margin | Window `SUM() OVER ()` |
-| Q10 | Top product category per store & store x category matrix | CTE + `ROW_NUMBER()` |
-| Q11 | Eid shopping period vs non-Eid daily revenue rate | `CASE WHEN` date-window classification |
-| Q12 | Customer value segmentation (Champions, Loyal, Repeat, One-time) | `CASE` buckets + window share % |
+### 3. Pareto VIP concentration: 14.9% of buyers drive 52.9% of revenue
+SQL Queries 7 and 12 uncover extreme concentration inside the active customer base:
+* Buying customers: 6,578 (81.5% repeat purchase rate, averaging 7.6 orders per buyer)
+* Champions (10+ orders, BDT 50k+ spend): roughly 980 buyers (~1.0K), generating ৳98.1M (52.9% of total revenue)
+* Loyal (5–9 orders): ~2.1K buyers generating ৳57.9M
+* Repeat (2–4 orders): ~2.3K buyers generating ৳24.8M
+* One-time buyers: ~1.2K buyers generating only ৳4.5M
 
-Expected output rows for all 12 queries are documented in `dataset/query_results.md` for reproducibility.
+At the individual level (SQL Q2), *Shahin Mridha* (Cumilla, 46 orders) leads all buyers at ৳308,386 lifetime spend, closely followed by *Omar Tripura* (Barishal, 47 orders, ৳304,545) and *Iqbal Rahman* (Dhaka, 32 orders, ৳296,480). The top 10 buyers alone generate ৳2,726,454 across 413 orders.
 
-## 4. Key Analytical Findings
+### 4. Actionable 90-day win-back list of 3,072 quiet buyers
+SQL Query 3 (`NOT EXISTS` against a 90-day `DATE_SUB` window) flags 3,072 previously active buyers who have not placed an order in the final 90 days of the dataset, led by *Sadia Bappy* (Mymensingh, last order 2024-01-01, 730 days quiet) and *Vasanti Khatun* (Dhaka, 729 days quiet).
 
-1. **Eid Shopping Surge (+45.8% Daily Rate):** Across 98 Eid-window days, daily revenue averages **৳348,062/day** compared to **৳238,711/day** outside Eid periods, with peak monthly revenue hitting **৳10.82M in March 2025**.
-2. **High Retention & Pareto Customer Value:** Out of 6,578 buying customers, **81.5%** are repeat buyers averaging **7.6 orders per buyer**. *Champions* (10+ orders, BDT 50k+ spend) represent 980 customers (14.9% of buyers) but generate **৳98.1M (52.9% of total revenue)**.
-3. **Actionable Win-Back Cohort:** **3,072 customers** have not placed an order in the last 90 days, giving the CRM team a prioritized reactivation list ranked by days inactive and historical orders.
-4. **Consistent Store Margins:** Across all 12 branches, gross margin stays tightly clustered between **37.2% and 38.6%** (overall **37.8%**, ৳69,979,138 gross profit), with *Dhanmondi Flagship* leading at **৳26,837,423 (14.5% share)**.
+### 5. Uniform margin discipline across all 12 stores and 5 categories
+SQL Queries 9 and 10 break down store revenue and category mix (`৳185,214,098` grand total across Accessories `৳16.56M`, Electronics `৳52.92M`, Fashion `৳72.87M`, Footwear `৳11.01M`, and Home & Living `৳31.86M`). *Nagorik Bazar Dhanmondi Flagship* contributes 14.5% of chain revenue (৳26,837,423, 7,078 orders, 37.5% margin), followed by *Uttara* (11.1%, ৳20,542,413) and *Chattogram GEC* (10.4%, ৳19,254,242). Fashion ranks #1 inside every single one of the 12 stores, while gross margin stays remarkably consistent between 37.2% and 38.6%.
 
-## 5. Business Recommendations
+---
 
-* **Launch a 90-Day Win-Back Campaign:** Target the 3,072 inactive buyers (Q3 list) with personalized SMS/bKash voucher offers before the next Eid cycle.
-* **Protect VIP Champions:** Assign dedicated retention perks to the 980 Champions (Q12) who generate over half of company revenue.
+## Business Recommendations
 
-## 6. Report Pages & Power BI Desktop Captures
+1. Trigger automated reactivation campaigns for the 3,072 win-back customers. With an 81.5% historical repeat rate and Champions averaging 10+ orders, converting even 10% of the Q3 win-back cohort back before Eid windows unlocks substantial high-margin repeat revenue without paid acquisition cost.
+2. Assign VIP tier retention benefits to the 980 Champions generating ৳98.1M. Protecting 14.9% of buyers who drive 52.9% of revenue with early Eid collection previews and free priority delivery locks in the store's core cash flow.
+3. Cross-sell Home & Living and Footwear to single-category Fashion buyers. Since Fashion leads all 12 branches (৳72.87M), targeted post-purchase vouchers on Footwear (currently ৳11.01M) or Accessories (৳16.56M) raise basket breadth across Dhanmondi, Uttara, and Chattogram GEC.
 
-### Page 1: Trends and Eid (SQL Q1, Q4, Q9, Q11)
-Monthly revenue bars with cumulative running total line, Eid vs non-Eid daily revenue rate, and 12-store revenue, share %, and gross margin ranking.
+---
+
+## SQL Queries & Data Model (`dataset/`)
+
+The MySQL database (`dataset/schema.sql`, `dataset/load_data.sql`) normalizes Piece 1 transaction lines into 5 tables (`customers` 8,000 rows, `products` 300 rows, `stores` 12 rows, `orders` 49,809 rows, `order_items` 50,052 rows).
+
+`dataset/queries.sql` answers 12 business questions, verified row-by-row against `dataset/query_results.md`:
+* **Q1 & Q4 (Monthly Trend & Running Total):** `DATE_FORMAT`, `GROUP BY`, and window `SUM(revenue) OVER (ORDER BY sales_month)`
+* **Q2 (Top 10 Customer LTV):** Multi-table `JOIN` across `customers`, `orders`, and `order_items`
+* **Q3 (90-Day Win-Back List):** Correlated `NOT EXISTS` subquery anchored to `MAX(order_date)` so historical snapshots stay reproducible.
+* **Q5 & Q10 (Category & Store Leaders):** CTEs paired with `RANK() OVER (PARTITION BY category ORDER BY revenue DESC)` and `ROW_NUMBER()`
+* **Q6 & Q8 (MoM Growth % & Inter-Order Gaps):** `LAG()` window functions paired with `DATEDIFF()`
+* **Q7, Q9, Q11, Q12 (Retention, Store Share, Eid vs Non-Eid, RFM Segments):** CTEs, `SUM(revenue) OVER ()` share calculations, and `CASE WHEN` classifications
+
+The Power BI model mirrors those exact SQL aggregates cleanly inside interactive DAX visuals styled with `assets/nagorik-bazar-powerbi-theme.json`.
+
+---
+
+## Report Pages & Power BI Desktop Captures
+
+### 1. Trends and Eid (SQL Q1, Q4, Q9, Q11)
+Monthly revenue bars with cumulative running total curve, Eid vs non-Eid daily revenue comparison (৳348,062 vs ৳238,711), and 12-store revenue, share %, gross profit, and margin table.
 
 ![Trends and Eid](screenshots/01-trends-and-eid.png)
 
-### Page 2: Customers and RFM (SQL Q2, Q3, Q7, Q12)
-Lifetime revenue and buyer count by value segment, top 10 customers by LTV (led by *Shahin Mridha* at ৳308,386), and the 90+ day quiet customers win-back list.
+### 2. Customers and RFM (SQL Q2, Q3, Q7, Q12)
+Buying customer count (6,578), repeat rate (81.5%), avg orders per buyer (7.6), win-back count (3,072), top LTV (৳308,386), RFM value segments, top 10 buyers, and the 90+ day win-back table.
 
 ![Customers and RFM](screenshots/02-customers-and-rfm.png)
 
-### Page 3: Category and Store Mix (SQL Q5, Q10)
-Top 10 products by revenue (sliceable by category) paired with a full 12-store x 5-category revenue matrix totaling ৳185,214,098.
+### 3. Category and Store Mix (SQL Q5, Q10)
+Top 10 products by revenue (sliceable by category and region) alongside the complete 12-store x 5-category revenue matrix totaling ৳185,214,098.
 
 ![Category and Store Mix](screenshots/03-category-and-store-mix.png)
 
-## 7. How to Open & Explore
+---
 
-1. **MySQL:** Run `dataset/schema.sql`, `dataset/load_data.sql`, and `dataset/queries.sql` in MySQL Workbench; verify against `dataset/query_results.md`.
-2. **Power BI:** Open `pbix/NagorikBazarSQLPack.pbix` in **Power BI Desktop**.
-3. **PDF:** Open `pdf/NagorikBazarSQLPack.pdf` for a static 3-page export.
+## How to Open & Files Included
 
-## Repository Structure
+1. **MySQL:** Execute `dataset/schema.sql`, `dataset/load_data.sql`, and `dataset/queries.sql` in MySQL Workbench; match output tables against `dataset/query_results.md`.
+2. **Power BI:** Download `pbix/NagorikBazarSQLPack.pbix` and open it in Power BI Desktop, or view `pdf/NagorikBazarSQLPack.pdf`.
 
 ```text
 nagorik-bazar-sql-reporting-pack/
@@ -89,3 +100,7 @@ nagorik-bazar-sql-reporting-pack/
 ├── screenshots/     # Power BI Desktop window captures (3 pages)
 └── README.md
 ```
+
+---
+
+> **Sample Data Notice:** This is a Sample Data Project. Nagorik Bazar is a fictional Bangladeshi retail chain created for portfolio demonstration. Store names, customer records, and transactions are synthetic sample data. No real business or customer data is used.
